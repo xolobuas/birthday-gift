@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Maria ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="confetti"></canvas>
+
+    <div class="background-hearts">💗 ✨ 💕 ✨ 💗</div>
+
+    <main class="birthday-container">
+
+        <section class="slide active">
+            <div class="emoji">🎂</div>
+            <h1>Happy Birthday, Maria!</h1>
+            <p>Today is all about celebrating someone truly special.</p>
+            <button onclick="nextSlide()">Open Your Surprise 💝</button>
+        </section>
+
+        <section class="slide">
+            <div class="emoji">🌹</div>
+            <h1>It's Your Special Day!</h1>
+            <p>May your day be filled with endless smiles, beautiful moments and all the happiness your heart can hold.</p>
+            <button onclick="nextSlide()">Next Surprise ✨</button>
+        </section>
+
+        <section class="slide">
+            <div class="emoji">💖</div>
+            <h1>To Someone Amazing</h1>
+            <p>May you never run out of reasons to smile, dreams to chase, or beautiful memories to create.</p>
+            <button onclick="nextSlide()">Keep Going 💕</button>
+        </section>
+
+        <section class="slide">
+            <div class="emoji">🥂</div>
+            <h1>A New Chapter Begins</h1>
+            <p>Another year of becoming wiser, stronger and even more wonderful. May this new chapter bring you everything you've been wishing for.</p>
+            <button onclick="nextSlide()">One More Thing 🎁</button>
+        </section>
+
+        <section class="slide">
+            <div class="emoji">🎁</div>
+            <h1>One Last Thing, Maria...</h1>
+            <p>Never forget how special you are. Keep shining, keep smiling and never stop being the beautiful person you are.</p>
+            <h2>Happy Birthday Once Again! ❤️</h2>
+            <button onclick="restart()">Celebrate Again 🎉</button>
+        </section>
+
+        <div class="slide-counter" id="counter">1 / 5</div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
